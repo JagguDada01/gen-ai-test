@@ -1,0 +1,21 @@
+[project]
+name = "titancloud-sre-rag"
+version = "0.1.0"
+description = "Enterprise Cloud SRE & Incident Runbook RAG Assistant using ChromaDB and local/API LLMs"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "chromadb>=0.6.0",
+    "pypdf>=5.0.0",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.3",
+]
+
+[dependency-groups]
+dev = [
+    "pillow>=11.0.0",
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
